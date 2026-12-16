@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R. X. Wang — Curriculum Vitae &amp; Portfolio</title>
+  <meta name="description" content="Curriculum Vitae and Spatial Research Portfolio of R. X. Wang — Geographer specialising in Urban Morphometrics, WebGIS, Political Geography, and Visual Analytics.">
+  <style>
+    :root {
+      --paper: #ffffff;
+      --ink: #000000;
+      --ink-secondary: #111111;
+      --ink-muted: #444444;
+      --rule: #000000;
+      --rule-light: #bbbbbb;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--paper);
+      color: var(--ink);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 16px 48px;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: "Courier New", "Liberation Mono", "Nimbus Mono PS", "DejaVu Sans Mono", Courier, monospace;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    a:hover,
+    a:focus-visible {
+      background-color: var(--ink);
+      color: var(--paper);
+      outline: 1px solid var(--ink);
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 32px;
+      background-color: var(--paper);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+    }
+
+    /* Top typewriter utility toolbar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+      border-bottom: 1px dashed var(--ink);
+      font-size: 12px;
+    }
+
+    .toolbar-label {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 5px 10px;
+      background-color: var(--paper);
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      border-radius: 0;
+      font-family: inherit;
+      font-size: 12px;
+      line-height: 1.3;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background-color: var(--ink);
+      color: var(--paper);
+      outline: 1px solid var(--ink);
+    }
+
+    .btn[aria-pressed="true"] {
+      background-color: var(--ink);
+      color: var(--paper);
+      font-weight: 700;
+    }
+
+    /* Manuscript Header */
+    .cv-header {
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 3px double var(--rule);
+    }
+
+    .doc-type {
+      margin: 0 0 6px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--ink-muted);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 4px 18px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 12.5px;
+    }
+
+    .contact-grid li {
+      color: var(--ink-secondary);
+    }
+
+    .contact-key {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Section Structure */
+    section {
+      margin-bottom: 28px;
+    }
+
+    section:last-of-type {
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--ink-secondary);
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .filter-caption {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-right: 4px;
+    }
+
+    /* Entries */
+    .entry {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dotted var(--rule-light);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .entry.is-hidden {
+      display: none;
+    }
+
+    .entry-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 4px 12px;
+      margin-bottom: 4px;
+    }
+
+    .entry-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-tag,
+    .entry-date {
+      font-size: 12px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .entry-meta {
+      margin: 0 0 6px;
+      font-size: 13px;
+      font-style: italic;
+      color: var(--ink-secondary);
+    }
+
+    .entry-desc {
+      margin: 0 0 6px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .entry-links {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink);
+    }
+
+    .entry-links span {
+      display: inline-block;
+      margin-right: 14px;
+    }
+
+    .cv-bullets {
+      margin: 4px 0 0;
+      padding-left: 20px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .cv-bullets li {
+      margin-bottom: 4px;
+    }
+
+    /* Skills Table-like Typewritten List */
+    .skills-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skills-list li {
+      margin-bottom: 8px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .skills-label {
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .cv-footer {
+      margin-top: 26px;
+      padding-top: 12px;
+      border-top: 3px double var(--rule);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px 8px 28px;
+        font-size: 13px;
+      }
+
+      .sheet {
+        padding: 20px 16px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 15mm 16mm;
+      }
+
+      html,
+      body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        font-size: 11px !important;
+        line-height: 1.45 !important;
+      }
+
+      .sheet {
+        max-width: none !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: none !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .entry,
+      .entry.is-hidden {
+        display: block !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      h1 {
+        font-size: 20px !important;
+      }
+
+      h2 {
+        font-size: 12.5px !important;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      a {
+        color: #000000 !important;
+        text-decoration: underline !important;
+      }
+
+      section {
+        margin-bottom: 18px;
+      }
+
+      .entry {
+        margin-bottom: 11px;
+        padding-bottom: 9px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="toolbar no-print" role="region" aria-label="Document Actions">
+      <span class="toolbar-label">Typewritten Manuscript Edition // A4 Ready</span>
+      <div class="toolbar-actions">
+        <a class="btn" href="./R_X_Wang_CV_Portfolio.pdf" download="R_X_Wang_CV_Portfolio.pdf">Download CV &amp; Portfolio (PDF)</a>
+        <button class="btn" type="button" id="print-btn">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <header class="cv-header">
+      <p class="doc-type">Curriculum Vitae &amp; Portfolio</p>
+      <h1>R. X. Wang</h1>
+      <p class="subtitle">Geographer &bull; Urban Morphometrics, WebGIS &amp; Spatial Research</p>
+      <ul class="contact-grid">
+        <li><span class="contact-key">BASE:</span> Singapore (Singaporean Citizen)</li>
+        <li><span class="contact-key">EMAIL:</span> <a href="mailto:reubenwxw@gmail.com">reubenwxw@gmail.com</a></li>
+        <li><span class="contact-key">LINKEDIN:</span> <a href="https://www.linkedin.com/in/r-x-wang-bb3971b2/" target="_blank" rel="noopener noreferrer">linkedin.com/in/r-x-wang-bb3971b2</a></li>
+        <li><span class="contact-key">GITHUB:</span> <a href="https://github.com/reubenwxw" target="_blank" rel="noopener noreferrer">@reubenwxw</a> / <a href="https://github.com/virgilxw" target="_blank" rel="noopener noreferrer">@virgilxw</a></li>
+        <li><span class="contact-key">LINKTREE:</span> <a href="https://linktr.ee/virgilxw" target="_blank" rel="noopener noreferrer">linktr.ee/virgilxw</a></li>
+        <li><span class="contact-key">PDF COPY:</span> <a href="./R_X_Wang_CV_Portfolio.pdf" target="_blank" rel="noopener noreferrer">R_X_Wang_CV_Portfolio.pdf</a></li>
+      </ul>
+    </header>
+
+    <section aria-labelledby="sec-profile">
+      <h2 id="sec-profile">I. Profile</h2>
+      <p>
+        Geographer and urban researcher integrating quantitative spatial science with qualitative political and cultural geography. Doctoral research examines global urban morphological convergence across 335 cities, 1.17 billion building footprints, and 6.99 million hexagonal cells using Multi-Scale Hexagonal Graph Neural Networks and interactive visual analytics designed to open computational workflows to non-specialist audiences.
+      </p>
+    </section>
+
+    <section aria-labelledby="sec-portfolio">
+      <h2 id="sec-portfolio">II. Selected WebGIS &amp; Research Portfolio (11 Works)</h2>
+
+      <div class="filter-bar no-print" role="group" aria-label="Filter Portfolio Items">
+        <span class="filter-caption">Filter:</span>
+        <button class="btn filter-btn" type="button" data-filter="all" aria-pressed="true">All (11)</button>
+        <button class="btn filter-btn" type="button" data-filter="webgis" aria-pressed="false">WebGIS &amp; Maps (6)</button>
+        <button class="btn filter-btn" type="button" data-filter="qualitative" aria-pressed="false">Qualitative Research (2)</button>
+        <button class="btn filter-btn" type="button" data-filter="writing" aria-pressed="false">Creative Writing &amp; Reporting (3)</button>
+      </div>
+
+      <div id="portfolio-list">
+        <article class="entry portfolio-item" data-category="webgis">
+          <div class="entry-head">
+            <h3 class="entry-title">1. Are Global Cities Converging in Urban Form? — 335-City Urban Morphometrics Atlas (Unified PhD v4.0)</h3>
+            <span class="entry-tag">[WEBGIS]</span>
+          </div>
+          <p class="entry-desc">
+            Interactive doctoral thesis interface and global morphometrics atlas pairing Chapters 4–7 analytical findings, hierarchical typology dendrograms, and live H3 hexagonal drill-down inspection across 335 cities.
+          </p>
+          <p class="entry-links">
+            <span>App: <a href="https://rxwang-phd-data-viz.pages.dev/" target="_blank" rel="noopener noreferrer">https://rxwang-phd-data-viz.pages.dev/</a></span>
+            <span>Quick-Start Atlas (Hong Kong): <a href="https://rxwang-phd-data-viz.pages.dev/?view=atlas&amp;layer=ease&amp;city=Hong_Kong" target="_blank" rel="noopener noreferrer">?view=atlas&amp;layer=ease&amp;city=Hong_Kong</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="webgis">
+          <div class="entry-head">
+            <h3 class="entry-title">2. Global Airpower &amp; Military Airbase Map 2026</h3>
+            <span class="entry-tag">[WEBGIS]</span>
+          </div>
+          <p class="entry-desc">
+            Global aviation infrastructure and force-posture atlas covering 20,078 airfields (&ge; 3,000 ft), IISS Military Balance 2026 national airpower data, and heavy GBAD coverage envelopes with a Cloudflare Pages tile proxy.
+          </p>
+          <p class="entry-links">
+            <span>App: <a href="https://global-airpower-map.pages.dev/" target="_blank" rel="noopener noreferrer">https://global-airpower-map.pages.dev/</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="webgis">
+          <div class="entry-head">
+            <h3 class="entry-title">3. Political Geography of the Mekong Watershed</h3>
+            <span class="entry-tag">[WEBGIS]</span>
+          </div>
+          <p class="entry-desc">
+            Hydropolitical WebGIS examining transboundary river governance, upstream-downstream cascade dams, resource infrastructure, and mainland Southeast Asian geopolitics across the Lancang-Mekong basin.
+          </p>
+          <p class="entry-links">
+            <span>App: <a href="https://mekong-political-geography.pages.dev/" target="_blank" rel="noopener noreferrer">https://mekong-political-geography.pages.dev/</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="webgis">
+          <div class="entry-head">
+            <h3 class="entry-title">4. The Ritual Alliances of Putian</h3>
+            <span class="entry-tag">[WEBGIS]</span>
+          </div>
+          <p class="entry-desc">
+            Historical GIS and digital humanities platform mapping irrigated plains, village polygons, lineage temples, and regional ritual alliances in Putian (building on Kenneth Dean &amp; Zhenman Zheng, 2009, Brill).
+          </p>
+          <p class="entry-links">
+            <span>App: <a href="https://putian-ritual-alliances.pages.dev/" target="_blank" rel="noopener noreferrer">https://putian-ritual-alliances.pages.dev/</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="webgis">
+          <div class="entry-head">
+            <h3 class="entry-title">5. Self-Determination: Singapore's 1955 Election</h3>
+            <span class="entry-tag">[WEBGIS]</span>
+          </div>
+          <p class="entry-desc">
+            Interactive electoral cartography and historical storytelling tracing constituency contests, political mobilisation, and decolonisation during Singapore's landmark 1955 Legislative Assembly election.
+          </p>
+          <p class="entry-links">
+            <span>App: <a href="https://singapore-election-1955.pages.dev/" target="_blank" rel="noopener noreferrer">https://singapore-election-1955.pages.dev/</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="webgis">
+          <div class="entry-head">
+            <h3 class="entry-title">6. Ecological Maps of Singapore</h3>
+            <span class="entry-tag">[WEBGIS]</span>
+          </div>
+          <p class="entry-desc">
+            Developed for the Asia Research Institute (NUS): multi-temporal historical topographic surveys (1885–present), vegetation cover transformations, and spatial records of weather extremes across Singapore.
+          </p>
+          <p class="entry-links">
+            <span>App: <a href="https://singapore-eco-maps.pages.dev/" target="_blank" rel="noopener noreferrer">https://singapore-eco-maps.pages.dev/</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="qualitative">
+          <div class="entry-head">
+            <h3 class="entry-title">7. Companion Research Report on Methods and Content of the Mekong Website</h3>
+            <span class="entry-tag">[QUALITATIVE]</span>
+          </div>
+          <p class="entry-desc">
+            Analytical accompaniment documenting data sourcing, cartographic design decisions, and critical hydropolitical framing behind the Political Geography of the Mekong Watershed WebGIS.
+          </p>
+          <p class="entry-links">
+            <span>Document: <a href="https://1drv.ms/w/c/030871ad732eacab/EausLnOtcQgggAO9cAIAAAABKIWHSKQrnvGjqdHRjuQZcQ?e=OprSwX" target="_blank" rel="noopener noreferrer">OneDrive Research Report</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="qualitative">
+          <div class="entry-head">
+            <h3 class="entry-title">8. Research Essay on How Race Shapes Singaporean Foreign Policy</h3>
+            <span class="entry-tag">[QUALITATIVE]</span>
+          </div>
+          <p class="entry-desc">
+            Qualitative political geography inquiry analysing ethnic identity, domestic racialised discourse, diaspora narratives, and foreign-policy positioning in Singapore.
+          </p>
+          <p class="entry-links">
+            <span>Document: <a href="https://1drv.ms/w/c/030871ad732eacab/EausLnOtcQgggAP_UwEAAAABur3lkzSWgK6GORnxoP7YDQ?e=KpwbP1" target="_blank" rel="noopener noreferrer">OneDrive Research Essay</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="writing">
+          <div class="entry-head">
+            <h3 class="entry-title">9. The Middle Ground — New Yorker Style Essay</h3>
+            <span class="entry-tag">[WRITING]</span>
+          </div>
+          <p class="entry-desc">
+            Long-form literary reportage and cultural essay written for The Middle Ground Singapore.
+          </p>
+          <p class="entry-links">
+            <span>Article PDF: <a href="https://1drv.ms/b/c/030871ad732eacab/EausLnOtcQgggAPoCQAAAAABvNEuqlNOuxpYZiRvEo0nJA?e=rbalqv" target="_blank" rel="noopener noreferrer">OneDrive Essay Archive</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="writing">
+          <div class="entry-head">
+            <h3 class="entry-title">10. The Middle Ground — Early 2015 Explainer on Donald Trump</h3>
+            <span class="entry-tag">[WRITING]</span>
+          </div>
+          <p class="entry-desc">
+            Early political explainer examining populism, media strategy, and campaign dynamics during the 2015 U.S. presidential primary cycle.
+          </p>
+          <p class="entry-links">
+            <span>Article PDF: <a href="https://1drv.ms/b/c/030871ad732eacab/EausLnOtcQgggAPoCQAAAAABcbrTAmaoVc72gbXXbmNUpw?e=MB58It" target="_blank" rel="noopener noreferrer">OneDrive Explainer Archive</a></span>
+          </p>
+        </article>
+
+        <article class="entry portfolio-item" data-category="writing">
+          <div class="entry-head">
+            <h3 class="entry-title">11. Art and Mental Health — Treehouse</h3>
+            <span class="entry-tag">[WRITING]</span>
+          </div>
+          <p class="entry-desc">
+            Reflective essay published in Tembusu College's Treehouse student publication examining artistic practice, community support, and mental health.
+          </p>
+          <p class="entry-links">
+            <span>Article: <a href="https://tembusu3.nus.edu.sg/treehouse/2019/04/art-and-mental-health" target="_blank" rel="noopener noreferrer">https://tembusu3.nus.edu.sg/treehouse/2019/04/art-and-mental-health</a></span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-education">
+      <h2 id="sec-education">III. Education</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">PhD in Urban Policy, Planning and Technology (SCDT)</h3>
+          <span class="entry-date">12/2022 – Present</span>
+        </div>
+        <p class="entry-meta">University of Strathclyde, Glasgow (Dual Appointment: Dept. of Governance &amp; Public Policy &amp; Dept. of Architecture; finishing part-time following Highlands hiking accident recovery — Draft v4.0 complete)</p>
+        <ul class="cv-bullets">
+          <li>Awarded the Professor Jeremy Whitehand Studentship; supervised by Ombretta Romice and Scott Cunningham.</li>
+          <li>Dissertation builds Multi-Scale Hexagonal Graph Neural Networks across 335 global cities (1.17B open-sourced buildings, 6.99M H3 cells, street networks) to test morphological convergence and democratise spatial visual analytics.</li>
+          <li>Graduate Teaching Assistant for 1st-year International Relations and Comparative Politics; guest lecturer in 4th-year undergraduate Chinese Politics.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">MRes, Human Geography: Spaces, Politics, Ecologies</h3>
+          <span class="entry-date">09/2021 – 09/2022</span>
+        </div>
+        <p class="entry-meta">University of Glasgow, Glasgow</p>
+        <ul class="cv-bullets">
+          <li>Recipient of the PGT Excellence Award Scholarship (School of Geography and Earth Sciences).</li>
+          <li>Dissertation investigated reactions amongst the UK ethnic Chinese community to Black-led anti-racist movements since the late 2010s using qualitative interviews and discourse analysis.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">B.SocSci (Hons), Double Major in Geography and Political Science</h3>
+          <span class="entry-date">06/2016 – 06/2020</span>
+        </div>
+        <p class="entry-meta">National University of Singapore (NUS)</p>
+        <ul class="cv-bullets">
+          <li>CAP 4.53 / 5.00 — Honours (Distinction), meeting 1:1 grade criteria; final-year independent study in WebGIS storytelling.</li>
+          <li>Tembusu College (University Town College Programme); selected among ~20 of ~250 students for an additional year of residence.</li>
+          <li>Tri-SEP Foreign Study Award: completed one exchange semester each at the University of St Andrews (Scotland) and Queen's University at Kingston (Canada); conducted ethnographic fieldwork in Cambodia (Field Investigation Module).</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-experience">
+      <h2 id="sec-experience">IV. Research &amp; Professional Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Research Apprentice — Politics, Economies, and Space Group</h3>
+          <span class="entry-date">09/2020 – 09/2021</span>
+        </div>
+        <p class="entry-meta">Department of Geography, National University of Singapore</p>
+        <ul class="cv-bullets">
+          <li>Provided research and remote teaching support during COVID-19; led a multi-linguistic student team researching the pedagogy of the Cambodia Field Studies module (lead author).</li>
+          <li>Developed four WebGIS and scrollytelling platforms for the Asia Research Institute (ARI) and Dept. of Chinese Studies, including <em>Putian Ritual Alliances</em>, <em>Ecological Maps of Singapore</em>, and a Malaysia spatial dataset site built in collaboration with Xiamen University Malaysia.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Research Assistant (Part-Time)</h3>
+          <span class="entry-date">2019 – 2020</span>
+        </div>
+        <p class="entry-meta">National University of Singapore — Dept. of Chinese Studies &amp; NUS Business School</p>
+        <ul class="cv-bullets">
+          <li>Built historical WebGIS interfaces for the Department of Chinese Studies, including components of the <em>Singapore Historical GIS</em>.</li>
+          <li>Prepared business case studies and assisted with faculty website maintenance at NUS Business School.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Editorial Intern</h3>
+          <span class="entry-date">2016</span>
+        </div>
+        <p class="entry-meta">The Middle Ground Singapore</p>
+        <ul class="cv-bullets">
+          <li>Reported, fact-checked, and copy-edited news and long-form features while managing daily publication schedules and social media channels.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Conscript (Signaller)</h3>
+          <span class="entry-date">2014 – 2015</span>
+        </div>
+        <p class="entry-meta">Singapore Armed Forces — Armoured Engineering Unit</p>
+        <ul class="cv-bullets">
+          <li>Completed full-time National Service prior to undergraduate matriculation, supporting field communications operations.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="sec-skills">
+      <h2 id="sec-skills">V. Technical Skills, Qualitative Methods, Research Interests &amp; Languages</h2>
+      <ul class="skills-list">
+        <li>
+          <span class="skills-label">GIS &amp; WebGIS:</span> QGIS, ArcGIS Server &amp; JS API, PostGIS/PostgreSQL, Leaflet, Mapbox GL JS, MapLibre, PMTiles, Tippecanoe, Uber H3, OpenStreetMap, Overture Maps, Microsoft Planetary Computer, Copernicus GHSL, FABDEM.
+        </li>
+        <li>
+          <span class="skills-label">Programming &amp; Data Stack:</span> Python (PyTorch / PyG, Momepy, Libpysal, GeoPandas, PyArrow, DuckDB), R, JavaScript, React, Next.js, D3.js, ScrollMagic, REST APIs, Git, Cloudflare Pages.
+        </li>
+        <li>
+          <span class="skills-label">Qualitative Methods &amp; Writing:</span> Ethnographic fieldwork, semi-structured interviews, focus groups, archival &amp; historical cartographic research, journalistic reporting, academic writing, undergraduate teaching.
+        </li>
+        <li>
+          <span class="skills-label">Research Interests:</span> Belt &amp; Road Initiative (BRI) &amp; diaspora diplomacy, public sphere &amp; nation-building, digital humanities, visual analytics democratisation, urban climate resilience, military aviation geography.
+        </li>
+        <li>
+          <span class="skills-label">Languages:</span> English (Native/Bilingual), Mandarin Chinese (Proficient), Singlish (Native).
+        </li>
+      </ul>
+    </section>
+
+    <footer class="cv-footer">
+      <span>R. X. Wang &mdash; Curriculum Vitae &amp; Portfolio</span>
+      <span>Static White-Paper Typewritten Edition &bull; Hosted on Cloudflare Pages</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+      const portfolioItems = Array.from(document.querySelectorAll('.portfolio-item'));
+      const printBtn = document.getElementById('print-btn');
+
+      function applyFilter(category) {
+        filterButtons.forEach((btn) => {
+          const isMatch = btn.dataset.filter === category;
+          btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+        });
+
+        portfolioItems.forEach((item) => {
+          if (category === 'all' || item.dataset.category === category) {
+            item.classList.remove('is-hidden');
+          } else {
+            item.classList.add('is-hidden');
+          }
+        });
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          applyFilter(btn.dataset.filter);
+        });
+      });
+
+      if (printBtn) {
+        printBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
