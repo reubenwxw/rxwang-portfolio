@@ -119,6 +119,40 @@
       border-bottom: 3px double var(--rule);
     }
 
+    .header-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .portrait {
+      flex: 0 0 auto;
+      width: 150px;
+      margin: 0;
+    }
+
+    .portrait img {
+      display: block;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      object-position: 30% 35%;
+      border: 1px solid var(--ink);
+      filter: grayscale(1) contrast(1.05);
+    }
+
+    .portrait figcaption {
+      margin-top: 4px;
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .header-top { flex-direction: column-reverse; }
+    }
+
     .doc-type {
       margin: 0 0 6px;
       font-size: 12px;
@@ -407,9 +441,17 @@
     </div>
 
     <header class="cv-header">
-      <p class="doc-type">Curriculum Vitae &amp; Portfolio</p>
-      <h1>R. X. Wang</h1>
-      <p class="subtitle">Interdisciplinary researcher by circumstance, Geographer by training. &bull; Urban Morphometrics, WebGIS &amp; Spatial Research</p>
+      <div class="header-top">
+        <div>
+          <p class="doc-type">Curriculum Vitae &amp; Portfolio</p>
+          <h1>R. X. Wang</h1>
+          <p class="subtitle">Interdisciplinary researcher by circumstance, Geographer by training. &bull; Urban Morphometrics, WebGIS &amp; Spatial Research</p>
+        </div>
+        <figure class="portrait">
+          <img src="./portrait.jpg" alt="R. X. Wang with his dog Holden on a Scottish summit above Loch Lomond">
+          <figcaption>With Holden, Loch Lomond</figcaption>
+        </figure>
+      </div>
       <ul class="contact-grid">
         <li><span class="contact-key">BASE:</span> Singapore (Singaporean Citizen) &bull; University of Strathclyde</li>
         <li><span class="contact-key">EMAIL:</span> <a href="mailto:reubenwxw@gmail.com">reubenwxw@gmail.com</a></li>
