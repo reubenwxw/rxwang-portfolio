@@ -342,6 +342,28 @@
       color: var(--ink);
     }
 
+    .signature {
+      margin: 22px 0 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .signature img {
+      display: block;
+      width: 170px;
+      height: auto;
+      mix-blend-mode: multiply;
+    }
+
+    .signature figcaption {
+      margin-top: 2px;
+      padding-top: 3px;
+      width: 200px;
+      border-top: 1px solid var(--ink);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
     .cv-footer {
       margin-top: 26px;
       padding-top: 12px;
@@ -775,6 +797,11 @@
         </li>
       </ul>
     </section>
+
+    <figure class="signature">
+      <img src="./signature.png" alt="Signature of R. X. Wang">
+      <figcaption>R. X. Wang</figcaption>
+    </figure>
 
     <footer class="cv-footer">
       <span>R. X. Wang &mdash; Curriculum Vitae &amp; Portfolio</span>
